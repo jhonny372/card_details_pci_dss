@@ -1,0 +1,16 @@
+<!-- Content Security Policy Meta Tag Example -->
+<meta
+  http-equiv="Content-Security-Policy"
+  content="
+    default-src 'self';
+    script-src 'self';
+    style-src 'self' 'unsafe-inline';
+    connect-src 'self' https://your-api.com;
+    img-src 'self' data:;
+    font-src 'self';
+    frame-ancestors 'none';
+    object-src 'none';
+    base-uri 'self';
+  "
+/>
+<!-- Add this to index.html <head> for CSP enforcement -->

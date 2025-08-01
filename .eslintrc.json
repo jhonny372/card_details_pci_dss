@@ -1,0 +1,12 @@
+{
+  "extends": ["react-app", "eslint:recommended"],
+  "plugins": ["react"],
+  "env": {
+    "browser": true,
+    "es2021": true
+  },
+  "rules": {
+    "no-console": ["error", { "allow": ["warn", "error"] }],
+    "react/prop-types": "off"
+  }
+}
